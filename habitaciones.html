@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habitaciones</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.contenedor{
+    width:400px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#0b5394;
+}
+
+label{
+    font-weight:bold;
+}
+
+input, select{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:15px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#0b5394;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#073763;
+}
+
+#resultado{
+    margin-top:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h2>Habitaciones</h2>
+
+<label>Número de habitación</label>
+<input type="number" id="numero">
+
+<label>Tipo de habitación</label>
+<select id="tipo">
+    <option>Individual</option>
+    <option>Doble</option>
+    <option>Familiar</option>
+</select>
+
+<label>Estado</label>
+<select id="estado">
+    <option>Disponible</option>
+    <option>Ocupada</option>
+</select>
+
+<button onclick="guardar()">Guardar</button>
+
+<div id="resultado"></div>
+
+</div>
+
+<script>
+
+function guardar(){
+
+let numero=document.getElementById("numero").value;
+let tipo=document.getElementById("tipo").value;
+let estado=document.getElementById("estado").value;
+
+document.getElementById("resultado").innerHTML=
+"<h3>Datos de la habitación</h3>"+
+"Número: "+numero+"<br>"+
+"Tipo: "+tipo+"<br>"+
+"Estado: "+estado;
+
+}
+
+</script>
+
+</body>
+</html>
